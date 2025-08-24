@@ -2,6 +2,18 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>UIAppFonts</key>
+	<array>
+		<string>TT Norms Pro Serif Trial Black.ttf</string>
+		<string>TT Norms Pro Serif Trial Bold.ttf</string>
+		<string>TT Norms Pro Serif Trial ExtraBold.ttf</string>
+		<string>TT Norms Pro Serif Trial ExtraLight.ttf</string>
+		<string>TT Norms Pro Serif Trial Light.ttf</string>
+		<string>TT Norms Pro Serif Trial Medium.ttf</string>
+		<string>TT Norms Pro Serif Trial Normal.ttf</string>
+		<string>TT Norms Pro Serif Trial Regular.ttf</string>
+		<string>TT Norms Pro Serif Trial Thin.ttf</string>
+	</array>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
@@ -15,8 +27,6 @@
 					<string>Default Configuration</string>
 					<key>UISceneDelegateClassName</key>
 					<string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
-					<key>UISceneStoryboardFile</key>
-					<string>Main</string>
 				</dict>
 			</array>
 		</dict>
